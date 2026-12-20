@@ -182,7 +182,7 @@ patch_components_meta:
     cr_version: 10.1.5
     case_version: 10.1.5
   mantaflow:
-    cr_version: 42.18.5
+    cr_version: 42.18.9
     csv_version: 2.4.17
     sub_channel: v2.417
     case_version: 2.4.17
