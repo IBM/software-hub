@@ -10,159 +10,158 @@ licenses_urls:
     description: IBM watsonx.data Premium Edition
 patch_components_meta:
   patch_info:
-    patch_id: 9
-    patch_date: "2026-11-12"
+    patch_id: 10
+    patch_date: "2026-12-23"
   analyticsengine:
-    cr_version: 5.4.9
-    csv_version: 5.4.9
-    sub_channel: v5.4.9
-    case_version: 5.4.9
+    cr_version: 5.4.10
+    csv_version: 5.4.10
+    sub_channel: v5.4.10
+    case_version: 5.4.10
   bigsql:
-    cr_version: 8.5.4
-    csv_version: 15.1.3
-    sub_channel: v15.4
-    case_version: 15.1.3
-    block_upgrade_patch:
-      - '>=8.3.7,<8.5.0'
+    cr_version: 8.5.5
+    csv_version: 15.1.4
+    sub_channel: v15.5
+    case_version: 15.1.4
+    block_upgrade_patch: '>=8.3.7,<8.5.0'
   br_orchestration:
-    cr_version: 5.4.8
-    csv_version: 5.4.8
-    case_version: 5.4.8
+    cr_version: 5.4.10
+    sub_channel: 5.4.10
+    case_version: 5.4.10
   canvasbase:
-    cr_version: 13.0.8
-    csv_version: 13.0.8
-    sub_channel: 13.0.8
-    case_version: 13.0.8
+    cr_version: 13.0.10
+    csv_version: 13.0.10
+    sub_channel: 13.0.10
+    case_version: 13.0.10
   ccs:
-    cr_version: 13.0.9
-    csv_version: 13.0.9
+    cr_version: 13.0.10
+    csv_version: 13.0.10
     sub_channel: v13.0
-    case_version: 13.0.9
+    case_version: 13.0.10
   cognos_analytics:
-    cr_version: 30.0.8
-    csv_version: 30.0.8
+    cr_version: 30.0.10
+    csv_version: 30.0.10
     sub_channel: v30.0
-    case_version: 30.0.8
+    case_version: 30.0.10
   cpd_platform:
-    cr_version: 5.10.8
-    csv_version: 6.10.8
-    case_version: 5.10.8
+    cr_version: 5.10.10
+    csv_version: 6.10.10
+    sub_channel: v6.10
+    case_version: 5.10.10
   dashboard:
     case_version: 5.0.3
     csv_version: 5.0.3
     cr_version: 5.4.3
   datagate:
-    cr_version: 15.4.9
-    csv_version: 15.4.9
+    cr_version: 15.4.10
+    csv_version: 15.4.10
     sub_channel: v15.4
-    case_version: 15.4.9+20261021.092306.247
-    operator_version: 15.4.9
+    case_version: 15.4.10
   datalineage:
-    cr_version: 5.4.8
-    csv_version: 5.4.8
-    sub_channel: v8.8
-    case_version: 5.4.8
+    cr_version: 5.4.10
+    csv_version: 5.4.10
+    sub_channel: v8.10
+    case_version: 5.4.10
   dataproduct:
-    cr_version: 5.4.8
-    csv_version: 5.4.8
-    sub_channel: v9.8
-    case_version: 5.4.8
+    cr_version: 5.4.10
+    csv_version: 5.4.10
+    sub_channel: v9.10
+    case_version: 5.4.10
   datarefinery:
-    cr_version: 13.0.8
-    case_version: 13.0.8
-    operator_version: 13.0.8
+    cr_version: 13.0.10
+    case_version: 13.0.10
+    operator_version: 13.0.10
   datastage_ent:
-    cr_version: 5.4.9
-    csv_version: 10.0.9
-    sub_channel: v10.9
-    case_version: 12.0.9
+    cr_version: 5.4.10
+    csv_version: 10.0.10
+    sub_channel: v10.10
+    case_version: 12.0.10
   datastage_ent_plus:
-    cr_version: 5.4.9
-    csv_version: 10.0.9
-    sub_channel: v10.9
-    case_version: 12.0.9
+    cr_version: 5.4.10
+    csv_version: 10.0.10
+    sub_channel: v10.10
+    case_version: 12.0.10
   dmc:
-    cr_version: 5.4.4
-    csv_version: 5.12.4
-    sub_channel: v5.12
-    case_version: 8.12.4
-  dods:
-    cr_version: 13.0.8
-    case_version: 13.0.8
-  dp:
-    cr_version: 5.4.8
-    csv_version: 12.0.8
-    sub_channel: v12.8
-    case_version: 12.0.8
-  dv:
-    cr_version: 3.4.4
-    csv_version: 9.1.3
-    sub_channel: v9.4
-    case_version: 9.1.3
-    block_upgrade_patch:
-      - '>=3.3.7,<3.4.0'
-  factsheet:
     cr_version: 5.4.5
-    case_version: 8.0.5
+    csv_version: 5.12.5
+    sub_channel: v5.12
+    case_version: 8.12.5
+  dods:
+    cr_version: 13.0.10
+    case_version: 13.0.10
+  dp:
+    cr_version: 5.4.10
+    csv_version: 12.0.10
+    sub_channel: v12.10
+    case_version: 12.0.10
+  dv:
+    cr_version: 3.4.5
+    csv_version: 9.1.4
+    sub_channel: v9.5
+    case_version: 9.1.4
+    block_upgrade_patch: '>=3.3.7,<3.4.0'
+  factsheet:
+    cr_version: 5.4.6
+    case_version: 8.0.6
+    operator_version: 8.0.6
   fdb_k8s:
-    csv_version: 5.4.2
+    csv_version: 5.4.10
     sub_channel: v5.4
   hee:
-    cr_version: 5.4.4
-    csv_version: 5.4.4
-    sub_channel: v5.44
-    case_version: 5.4.4
+    cr_version: 5.4.5
+    csv_version: 5.4.5
+    sub_channel: v5.45
+    case_version: 5.4.5
   cpfs:
-    csv_version: 4.19.4
-    case_version: 4.19.4
+    csv_version: 4.19.6
+    case_version: 4.19.6
     sub_channel: v4.19
   ibm-common-service-operator:
-    cr_version: 4.19.4
+    cr_version: 4.19.6
   ibm-iam-operator:
-    cr_version: 4.18.3
+    cr_version: 4.18.5
   ibm-namespace-scope-operator:
-    cr_version: 4.3.9
+    cr_version: 4.3.11
   ibm-cert-manager:
-    csv_version: 4.2.25
-    case_version: 4.2.25
-    sub_channel: v4.2
-  ibm-licensing:
     csv_version: 4.2.26
     case_version: 4.2.26
     sub_channel: v4.2
+  ibm-licensing:
+    csv_version: 4.2.27
+    case_version: 4.2.27
+    sub_channel: v4.2
   ibm_usage_metering:
-    case_version: 1.0.9
-    csv_version: 1.0.9
+    case_version: 1.0.10
+    csv_version: 1.0.10
     sub_channel: v1.0
-    cr_version: 1.0.9
+    cr_version: 1.0.10
   ibm_neo4j:
-    cr_version: 1.4.8
-    csv_version: 1.4.8
-    sub_channel: v5.8
-    case_version: 1.4.8
+    cr_version: 1.4.10
+    csv_version: 1.4.10
+    sub_channel: v5.10
+    case_version: 1.4.10
   ibm_pg_operator:
-    case_version: 28.3.3
+    case_version: 28.4.11
     sub_channel: v28
-    csv_version: 28.3.3
-    cr_version: 28.3.3
+    csv_version: 28.4.11
+    cr_version: 28.4.11
   ibm_wxd_opensearch:
-    cr_version: 3.10.4
-    case_version: 3.10.4
-    operator_version: 3.10.4
+    cr_version: 3.10.5
+    case_version: 3.10.5
+    operator_version: 3.10.5
   ibm_wxd_openrag:
-    cr_version: 1.0.5
-    case_version: 1.0.5
-    operator_version: 1.0.5
+    cr_version: 1.0.6
+    case_version: 1.0.6
+    operator_version: 1.0.6
   ikc_premium:
-    cr_version: 5.4.8
-    csv_version: 5.4.8
-    sub_channel: v9.8
-    case_version: 5.4.8
+    cr_version: 5.4.10
+    csv_version: 5.4.10
+    sub_channel: v9.10
+    case_version: 5.4.10
   ikc_standard:
-    cr_version: 5.4.8
-    csv_version: 5.4.8
-    sub_channel: v9.8
-    case_version: 5.4.8
+    cr_version: 5.4.10
+    csv_version: 5.4.10
+    sub_channel: v9.10
+    case_version: 5.4.10
   informix_cp4d:
     cr_version: 10.2.3
     case_version: 10.2.3
@@ -170,158 +169,159 @@ patch_components_meta:
     cr_version: 10.2.3
     case_version: 10.2.3
   mantaflow:
-    cr_version: 42.17.29
-    csv_version: 2.5.8
-    sub_channel: v2.58
-    case_version: 2.5.8
+    cr_version: 42.18.9
+    csv_version: 2.5.10
+    sub_channel: v2.510
+    case_version: 2.5.10
   match360:
-    cr_version: 4.12.90
-    csv_version: 4.12.8
+    cr_version: 4.12.111
+    csv_version: 4.12.10
     sub_channel: v4.12
-    case_version: 4.12.8
+    case_version: 4.12.10
   model_gateway:
-    cr_version: 13.0.8
-    csv_version: 13.0.8
+    cr_version: 13.0.10
+    csv_version: 13.0.10
     sub_channel: v13.0
-    case_version: 13.0.8
+    case_version: 13.0.10
   opencontent_fdb:
-    cr_version: 5.4.4
-    csv_version: 5.4.4
+    cr_version: 5.4.10
+    csv_version: 5.4.10
     sub_channel: '5.4'
-    case_version: 5.4.4
+    case_version: 5.4.10
   opencontent_opensearch:
-    cr_version: 1.5.3
-    csv_version: 1.5.3
-    sub_channel: v1.1
-    case_version: 1.5.3
-    operator_version: 1.5.3
+    case_version: 1.5.11
+    csv_version: 1.5.11
+    cr_version: 1.5.11
+    sub_channel: "v1.1"
+    operator_version: 1.5.11
   opencontent_rabbitmq:
-    case_version: 1.4.3
-    csv_version: 1.4.3
+    cr_version: 1.7.2
+    csv_version: 1.7.2
     sub_channel: v1.0
-    cr_version: 1.4.3
-    operator_version: 1.4.3
+    case_version: 1.7.2
   planning_analytics:
-    cr_version: 5.4.5
-    csv_version: 5.4.5
-    sub_channel: v12.5
-    case_version: 5.4.5
+    cr_version: 5.4.6
+    csv_version: 5.4.6
+    sub_channel: v12.6
+    case_version: 5.4.6
   replication:
     cr_version: 5.4.2
     case_version: 5.4.2
     operator_version: 8.2.0
   rstudio:
-    cr_version: 13.0.8
-    csv_version: 13.0.8
-    sub_channel: v13.0
-    case_version: 13.0.8
+    cr_version: 13.0.10
+    csv_version: 13.0.10
+    sub_channel: '13.0'
+    case_version: 13.0.10
   scheduler:
-    cr_version: 2.0.7
-    csv_version: 2.0.7
+    cr_version: 2.0.8
+    csv_version: 2.0.8
     sub_channel: v2.0
-    case_version: 2.0.7
+    case_version: 2.0.8
   semantic_automation:
-    cr_version: 5.4.8
-    csv_version: 5.4.8
-    sub_channel: v9.8
-    case_version: 5.4.8
+    cr_version: 5.4.10
+    csv_version: 5.4.10
+    sub_channel: v9.10
+    case_version: 5.4.10
   spss:
-    cr_version: 13.0.8
-    csv_version: 13.0.8
-    sub_channel: 13.0.8
-    case_version: 13.0.8
+    cr_version: 13.0.10
+    csv_version: 13.0.10
+    sub_channel: 13.0.10
+    case_version: 13.0.10
   syntheticdata:
-    cr_version: 13.0.8
-    csv_version: 13.0.8
-    sub_channel: 13.0.8
-    case_version: 13.0.8
+    cr_version: 13.0.10
+    csv_version: 13.0.10
+    sub_channel: 13.0.10
+    case_version: 13.0.10
   udp:
-    cr_version: 5.4.8
-    csv_version: 5.4.8
-    sub_channel: v5.48
-    case_version: 5.4.8
+    cr_version: 5.4.10
+    csv_version: 5.4.10
+    sub_channel: v5.410
+    case_version: 5.4.10
   watsonx_ai:
-    cr_version: 13.0.8
-    csv_version: 13.0.8
+    cr_version: 13.0.10
+    csv_version: 13.0.10
     sub_channel: v13.0
-    case_version: 13.0.8
+    case_version: 13.0.10
   watsonx_ai_ifm:
-    cr_version: 13.0.8
-    csv_version: 13.0.8
+    cr_version: 13.0.10
+    csv_version: 13.0.10
     sub_channel: v13.0
-    case_version: 13.0.8
+    case_version: 13.0.10
   watsonx_data:
-    cr_version: 2.4.9
-    csv_version: 7.0.9
+    cr_version: 2.4.10
+    csv_version: 7.0.10
     sub_channel: '7.0'
-    case_version: 7.0.9
+    case_version: 7.0.10
   watsonx_data_premium:
-    cr_version: 2.4.9
-    csv_version: 7.0.9
+    cr_version: 2.4.10
+    csv_version: 7.0.10
     sub_channel: '7.0'
-    case_version: 7.0.9
+    case_version: 7.0.10
   watsonx_dataintegration:
     cr_version: 2.4.9
     case_version: 2.5.9
     operator_version: 2.4.9
   watsonx_dataintelligence:
-    cr_version: 2.4.8
-    csv_version: 2.4.8
-    sub_channel: v2.48
-    case_version: 2.4.8
+    cr_version: 2.4.10
+    csv_version: 2.4.10
+    sub_channel: v2.4.10
+    case_version: 2.4.10
   watsonx_governance:
-    cr_version: 2.4.3
-    case_version: 6.0.3
+    cr_version: 2.4.4
+    case_version: 6.0.4
+    operator_version: 6.0.4
   watson_speech:
-    cr_version: 5.4.3
-    csv_version: 12.0.8
-    case_version: 12.0.8
-  wca:
-    cr_version: 5.4.9
-    case_version: 5.4.9
-    operator_version: 5.4.9
-  wca_ansible:
-    cr_version: 5.4.9
-    case_version: 5.4.9
-    operator_version: 5.4.9
-  wca_base:
-    cr_version: 5.4.9
-    case_version: 5.4.9
-    operator_version: 5.4.9
-  wca_z_agentic:
-    cr_version: 2.8.34
-    csv_version: 2.2.4
-    sub_channel: v3.0
-    case_version: 2.2.4
-  wkc:
-    cr_version: 5.4.8
-    csv_version: 2.4.8
-    sub_channel: v10.8
-    case_version: 5.4.8
-  wml:
     cr_version: 5.4.4
-    csv_version: 10.0.4
+    csv_version: 12.0.10
+    sub_channel: v12.0
+    case_version: 12.0.10
+  wca:
+    cr_version: 5.4.10
+    case_version: 5.4.10
+    operator_version: 5.4.10
+  wca_ansible:
+    cr_version: 5.4.10
+    case_version: 5.4.10
+    operator_version: 5.4.10
+  wca_base:
+    cr_version: 5.4.10
+    case_version: 5.4.10
+    operator_version: 5.4.10
+  wca_z_agentic:
+    cr_version: 2.8.35
+    csv_version: 2.2.5
+    sub_channel: v3.0
+    case_version: 2.2.5
+  wkc:
+    cr_version: 5.4.10
+    csv_version: 2.4.10
+    sub_channel: v10.10
+    case_version: 5.4.10
+  wml:
+    cr_version: 5.4.5
+    csv_version: 10.0.5
     sub_channel: v10.0
-    case_version: 13.0.4
+    case_version: 13.0.5
   ws_runtimes:
-    cr_version: 13.0.3
-    csv_version: 13.0.3
-    sub_channel: 13.0.3
-    case_version: 13.0.3
+    cr_version: 13.0.4
+    csv_version: 13.0.4
+    sub_channel: 13.0.4
+    case_version: 13.0.4
   ws:
-    cr_version: 13.0.8
-    case_version: 13.0.8
-    operator_version: 13.0.8
+    cr_version: 13.0.10
+    case_version: 13.0.10
+    operator_version: 13.0.10
   ws_pipelines:
-    cr_version: 5.4.9
-    csv_version: 13.0.9
-    sub_channel: "v13.0"
-    case_version: 13.0.9
+    cr_version: 5.4.10
+    csv_version: 13.0.10
+    sub_channel: v13.0
+    case_version: 13.0.10
   zen:
-    cr_version: 6.10.8
-    csv_version: 6.10.8
-    sub_channel: v6.10
-    case_version: 6.10.8
+    cr_version: 6.10.10
+    csv_version: 6.10.10
+    sub_channel: '6.10'
+    case_version: 6.10.10
   streamsets:
     cr_version: 6.4.8
     case_version: 10.0.8
@@ -330,34 +330,34 @@ patch_components_meta:
     cr_version: 1.18.5
     case_version: 1.18.5
   db2aaservice:
-    cr_version: 5.4.9
-    csv_version: 8.4.0
-    sub_channel: v8.4
-    case_version: 5.4.9
+    cr_version: 5.4.10
+    csv_version: 8.5.0
+    sub_channel: v8.5
+    case_version: 5.4.10
   db2oltp:
-    cr_version: 5.4.9
-    csv_version: 8.4.0
-    sub_channel: v8.4
-    case_version: 5.4.9
+    cr_version: 5.4.10
+    csv_version: 8.5.0
+    sub_channel: v8.5
+    case_version: 5.4.10
   db2u:
-    cr_version: 8.4.0
-    csv_version: 8.4.0
-    sub_channel: v8.4
-    case_version: 8.0.4
+    cr_version: 8.5.0
+    csv_version: 8.5.0
+    sub_channel: v8.5
+    case_version: 8.0.5
   db2wh:
-    cr_version: 5.4.9
-    csv_version: 8.4.0
-    sub_channel: v8.4
-    case_version: 5.4.9
+    cr_version: 5.4.10
+    csv_version: 8.5.0
+    sub_channel: v8.5
+    case_version: 5.4.10
   openscale:
-    cr_version: 5.4.2
-    case_version: 11.0.2
-    operator_version: 10.0.2
+    cr_version: 5.4.4
+    case_version: 11.0.4
+    operator_version: 10.0.4
   openpages:
-    case_version: 11.0.1
-    csv_version: 11.0.1
-    cr_version: 10.0.1
+    cr_version: 10.0.2
+    csv_version: 11.0.2
     sub_channel: v11.0
+    case_version: 11.0.2
   productmaster:
     case_version: 10.0.4
     csv_version: 10.0.4
@@ -366,66 +366,68 @@ patch_components_meta:
   productmaster_instance:
     cr_version: 10.0.4
   watson_assistant:
-    cr_version: 5.4.4
-    csv_version: 5.17.1
-    case_version: 5.17.1
+    cr_version: 5.4.5
+    case_version: 5.17.2
   watson_discovery:
-    case_version: 12.0.1
+    cr_version: 5.4.2
+    csv_version: 12.0.2
     sub_channel: v12.0
-    csv_version: 12.0.1
-    cr_version: 5.4.1
+    case_version: 12.0.2
   watson_gateway:
-    cr_version: 2.4.4
-    csv_version: 2.4.4
-    sub_channel: 2.4.4
-    case_version: 2.4.4
+    cr_version: 2.11.0
+    csv_version: 2.11.0
+    operator_version: 2.11.0
+    case_version: 2.11.0
   watsonx_bi_assistant:
     cr_version: 3.5.9
     case_version: 3.5.9
     operator_version: 3.5.9
   watsonx_orchestrate:
-    cr_version: 8.0.4
-    csv_version: 8.0.4
-    sub_channel: v8.0
-    case_version: 8.0.4
+    cr_version: 8.0.5
+    sub_channel: '8.0'
+    case_version: 8.0.5
   wca_z_understand:
-    cr_version: 2.8.305
-    csv_version: 2.0.3
+    cr_version: 2.8.312
+    csv_version: 2.0.4
     sub_channel: v2.0
-    case_version: 2.0.3
-    operator_version: 2.0.3
+    case_version: 2.0.4
+    operator_version: 2.0.4
   ibm-databand:
     cr_version: 54.0.8
     csv_version: 54.0.8
     sub_channel: 54.0.8
     case_version: 54.0.8
   ibm-streamsets-sdi:
-    cr_version: 6.4.9
-    case_version: 3.0.9
-    operator_version: 6.4.9
+    cr_version: 6.4.10
+    case_version: 3.0.10
+    operator_version: 6.4.10
   data_governor:
-    cr_version: 3.43.9
-    csv_version: 9.0.2
+    cr_version: 3.48.0
+    csv_version: 9.0.3
     sub_channel: v9.0
-    case_version: 9.0.2
+    case_version: 9.0.3
   ibm_swhcc:
-    cr_version: 5.10.8
-    csv_version: 6.10.8
+    cr_version: 5.10.10
+    csv_version: 6.10.10
     sub_channel: v6.10
-    case_version: 5.10.8
+    case_version: 5.10.10
   ibm_redis_cp:
-    cr_version: 1.4.1
-    csv_version: 1.4.1
+    cr_version: 1.4.2
+    csv_version: 1.4.2
     sub_channel: v1.4
-    case_version: 1.4.1
+    case_version: 1.4.2
   postgresql:
-    case_version: 5.40.2
+    cr_version: 1.28.6
+    csv_version: 1.28.6
     sub_channel: stable-v1.28
-    csv_version: 1.28.5
-    cr_version: 1.28.5
-    operator_version: 1.28.5
+    case_version: 5.40.3
   edb_cp4d:
-    cr_version: 5.40.1
-    csv_version: 5.40.1
+    cr_version: 5.40.2
+    csv_version: 5.40.2
     sub_channel: v5.40
-    case_version: 5.40.1
+    case_version: 5.40.2
+  voice_gateway:
+    cr_version: 1.14.10
+    csv_version: 1.14.10
+    sub_channel: '1.14'
+    case_version: 1.14.10
